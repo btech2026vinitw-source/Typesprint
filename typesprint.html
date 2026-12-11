@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Typesprint | Typing Speed Test</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Connect JavaScript file -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="app">
+
+        <!-- Header -->
+        <header class="topbar">
+
+            <a class="brand" href="#">
+                <span class="brand-icon">T</span>
+                <span>typesprint<span class="brand-dot">.</span></span>
+            </a>
+
+            <span class="tagline">TYPING SPEED TEST</span>
+
+        </header>
+
+
+        <!-- Introduction -->
+        <section class="intro">
+
+            <p class="eyebrow">PRACTICE MAKES PROGRESS</p>
+
+            <h1>Find your typing <span>flow.</span></h1>
+
+            <p class="subtitle">
+                Test your speed, improve your accuracy,
+                and track your personal best.
+            </p>
+
+        </section>
+
+
+        <!-- Main Typing Test -->
+        <section class="test-card">
+
+            <!-- Duration and Timer -->
+            <div class="test-toolbar">
+
+                <div>
+
+                    <label for="duration">TEST DURATION</label>
+
+                    <select id="duration">
+
+                        <option value="30">30 seconds</option>
+
+                        <option value="60" selected>
+                            60 seconds
+                        </option>
+
+                        <option value="120">120 seconds</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="timer-box">
+
+                    <span class="mini-label">TIME LEFT</span>
+
+                    <strong id="timer">60</strong>
+
+                    <span class="seconds">SEC</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Passage Display -->
+            <div class="passage-heading">
+
+                <span>TYPE THE PASSAGE BELOW</span>
+
+                <span id="passage-count">Passage 1</span>
+
+            </div>
+
+            <div id="passage" class="passage"></div>
+
+
+            <!-- Typing Area -->
+            <label class="input-label" for="typing-input">
+                YOUR TYPING AREA
+            </label>
+
+            <textarea
+                id="typing-input"
+                rows="4"
+                placeholder="Start typing here. The timer begins with your first key press..."
+                spellcheck="false"
+                autocapitalize="off"
+                autocomplete="off">
+            </textarea>
+
+
+            <!-- Status and Restart -->
+            <div class="test-footer">
+
+                <span id="status">
+                    Ready when you are. Start typing to begin.
+                </span>
+
+                <button id="restart-btn" type="button">
+                    ↻ Restart test
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Result Card -->
+        <section id="result-card" class="result-card hidden">
+
+            <div class="result-heading">
+
+                <div>
+
+                    <p class="eyebrow">TEST COMPLETED</p>
+
+                    <h2>Your result</h2>
+
+                </div>
+
+                <span class="result-mark">✓</span>
+
+            </div>
+
+
+            <!-- Result Statistics -->
+            <div class="stats-grid">
+
+                <div class="stat">
+                    <span>WPM</span>
+                    <strong id="result-wpm">0.0</strong>
+                </div>
+
+                <div class="stat">
+                    <span>ACCURACY</span>
+                    <strong id="result-accuracy">0.0%</strong>
+                </div>
+
+                <div class="stat">
+                    <span>CORRECT CHARACTERS</span>
+                    <strong id="result-correct">0</strong>
+                </div>
+
+                <div class="stat">
+                    <span>TOTAL CHARACTERS</span>
+                    <strong id="result-total">0</strong>
+                </div>
+
+            </div>
+
+            <p id="save-message" class="save-message"></p>
+
+        </section>
+
+
+        <!-- Top 5 Leaderboard -->
+        <section class="leaderboard">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="eyebrow">YOUR PROGRESS</p>
+
+                    <h2>Top 5 scores</h2>
+
+                </div>
+
+                <span class="small-note">
+                    Saved on this browser
+                </span>
+
+            </div>
+
+
+            <div class="table-wrap">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>#</th>
+                            <th>Date</th>
+                            <th>Duration</th>
+                            <th>WPM</th>
+                            <th>Accuracy</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="scores-body">
+
+                        <tr>
+                            <td colspan="5" class="empty-row">
+                                No scores yet. Complete a test to see your results.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            Keep practising. Every keystroke counts.
+        </footer>
+
+    </main>
+
+</body>
+</html>
